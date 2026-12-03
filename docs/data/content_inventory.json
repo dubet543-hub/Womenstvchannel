@@ -1,0 +1,2151 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-03T13:02:19+00:00",
+  "generator": "tools/audit/build_inventory.py",
+  "status_legend": {
+    "verified": "Read directly from a live public source during generation.",
+    "unavailable": "Not exposed by any keyless public source; value is null.",
+    "inferred": "Derived by the auditor; never used as production data."
+  },
+  "site": {
+    "url": "https://womenstvchannel.com",
+    "name": "Womenstvchannel",
+    "tagline": null,
+    "cms": "WordPress (REST API at /wp-json/)",
+    "rest_namespaces": [
+      "oembed/1.0",
+      "wc/v3",
+      "fluentform/v1",
+      "hostinger-easy-onboarding/v1",
+      "litespeed/v1",
+      "litespeed/v3",
+      "elementor-mcp-composer/v1.0.22",
+      "elementor-one/v1",
+      "hostinger-ai-assistant/v1",
+      "hostinger-amplitude/v1",
+      "hostinger-reach/v1",
+      "hostinger-tools-plugin/v1",
+      "elementor/v1/documents",
+      "elementor/v1",
+      "elementor-ai/v1",
+      "elementor/v1/feedback",
+      "wp-abilities/v1",
+      "mcp",
+      "wp/v2",
+      "wp-site-health/v1",
+      "wp-block-editor/v1"
+    ],
+    "site_logo_media_id": 1486,
+    "site_icon_media_id": null
+  },
+  "sources": {
+    "home_page_rest": "https://womenstvchannel.com/wp-json/wp/v2/pages/565",
+    "all_video_page_rest": "https://womenstvchannel.com/wp-json/wp/v2/pages/1609",
+    "channel_rss": {
+      "UC8ZbQ9zpqhOjYSzqBAIlFBw": "https://www.youtube.com/feeds/videos.xml?channel_id=UC8ZbQ9zpqhOjYSzqBAIlFBw",
+      "UCLn0CjE28xvfpy_w0KCbLPQ": "https://www.youtube.com/feeds/videos.xml?channel_id=UCLn0CjE28xvfpy_w0KCbLPQ"
+    },
+    "oembed": "https://www.youtube.com/oembed?url=<watch-url>&format=json"
+  },
+  "youtube_channels": [
+    {
+      "channel_id": "UC8ZbQ9zpqhOjYSzqBAIlFBw",
+      "url": "https://www.youtube.com/@womenstvchannel8017",
+      "uploads_playlist_id": "UU8ZbQ9zpqhOjYSzqBAIlFBw",
+      "rss_title": "Women's TV Channel",
+      "rss_status": 200,
+      "rss_entry_count": 15,
+      "rss_note": "YouTube RSS returns only the 15 most recent uploads.",
+      "rss_video_ids_not_on_website": []
+    },
+    {
+      "channel_id": "UCLn0CjE28xvfpy_w0KCbLPQ",
+      "url": "https://www.youtube.com/@WomensTvchannel-n1z",
+      "uploads_playlist_id": "UULn0CjE28xvfpy_w0KCbLPQ",
+      "rss_title": "Womens Tv channel",
+      "rss_status": 200,
+      "rss_entry_count": 1,
+      "rss_note": "YouTube RSS returns only the 15 most recent uploads.",
+      "rss_video_ids_not_on_website": []
+    }
+  ],
+  "homepage": {
+    "hero_video_id": "LucvPR9TwUc",
+    "rows": [
+      {
+        "title": "Ghar Ghar Mein Hai Kuch Khaas",
+        "video_ids": [
+          "WpZ1UwZf6s4"
+        ]
+      },
+      {
+        "title": "20s Show",
+        "video_ids": [
+          "LucvPR9TwUc",
+          "YVy2jhgsd6I",
+          "7CyoXmA4hL0",
+          "X0-3xLHjjrs",
+          "Bupoz45L4ns",
+          "NRlCzEMAXOQ"
+        ]
+      },
+      {
+        "title": "womens tv fun and masti",
+        "video_ids": []
+      },
+      {
+        "title": "womens tv talk show",
+        "video_ids": []
+      }
+    ],
+    "see_more_url": "https://womenstvchannel.com/all-video/"
+  },
+  "website_category_pages": [
+    {
+      "slug": "short-stories",
+      "title": "Short Stories",
+      "url": "https://womenstvchannel.com/short-stories/",
+      "page_id": 1511,
+      "modified_gmt": "2025-10-07T05:33:20",
+      "has_content": false,
+      "video_ids": []
+    },
+    {
+      "slug": "small-web-series",
+      "title": "Small Web Series",
+      "url": "https://womenstvchannel.com/small-web-series/",
+      "page_id": 1509,
+      "modified_gmt": "2025-10-07T05:32:51",
+      "has_content": false,
+      "video_ids": []
+    },
+    {
+      "slug": "education-for-all",
+      "title": "Education For All",
+      "url": "https://womenstvchannel.com/education-for-all/",
+      "page_id": 1507,
+      "modified_gmt": "2025-10-07T05:32:18",
+      "has_content": false,
+      "video_ids": []
+    },
+    {
+      "slug": "documentry",
+      "title": "Documentry",
+      "url": "https://womenstvchannel.com/documentry/",
+      "page_id": 1505,
+      "modified_gmt": "2025-10-07T05:31:42",
+      "has_content": false,
+      "video_ids": []
+    },
+    {
+      "slug": "talk-show",
+      "title": "Talk Show",
+      "url": "https://womenstvchannel.com/talk-show/",
+      "page_id": 1503,
+      "modified_gmt": "2025-10-07T05:31:20",
+      "has_content": false,
+      "video_ids": []
+    },
+    {
+      "slug": "blockbuster-of-india",
+      "title": "Blockbuster Of India",
+      "url": "https://womenstvchannel.com/blockbuster-of-india/",
+      "page_id": 1501,
+      "modified_gmt": "2025-10-07T05:30:54",
+      "has_content": false,
+      "video_ids": []
+    },
+    {
+      "slug": "daily-drama",
+      "title": "Daily Drama",
+      "url": "https://womenstvchannel.com/daily-drama/",
+      "page_id": 1499,
+      "modified_gmt": "2025-10-07T05:30:25",
+      "has_content": false,
+      "video_ids": []
+    },
+    {
+      "slug": "inspiring-life",
+      "title": "Inspiring Life",
+      "url": "https://womenstvchannel.com/inspiring-life/",
+      "page_id": 1497,
+      "modified_gmt": "2025-10-07T05:29:44",
+      "has_content": false,
+      "video_ids": []
+    },
+    {
+      "slug": "fun-and-masti",
+      "title": "Fun and Masti",
+      "url": "https://womenstvchannel.com/fun-and-masti/",
+      "page_id": 1494,
+      "modified_gmt": "2025-10-07T05:28:20",
+      "has_content": false,
+      "video_ids": []
+    },
+    {
+      "slug": "womens-tv-show",
+      "title": "Women’s Tv Show",
+      "url": "https://womenstvchannel.com/womens-tv-show/",
+      "page_id": 1491,
+      "modified_gmt": "2025-10-07T05:29:13",
+      "has_content": false,
+      "video_ids": []
+    }
+  ],
+  "wordpress_post_categories": [
+    {
+      "id": 1,
+      "count": 0,
+      "link": "https://womenstvchannel.com/category/blog/",
+      "name": "Blog",
+      "slug": "blog",
+      "note": "Attached only to theme-demo (Lorem Ipsum) blog posts; not video categories."
+    },
+    {
+      "id": 3,
+      "count": 4,
+      "link": "https://womenstvchannel.com/category/guide/",
+      "name": "Guide",
+      "slug": "guide",
+      "note": "Attached only to theme-demo (Lorem Ipsum) blog posts; not video categories."
+    },
+    {
+      "id": 4,
+      "count": 3,
+      "link": "https://womenstvchannel.com/category/health/",
+      "name": "Health",
+      "slug": "health",
+      "note": "Attached only to theme-demo (Lorem Ipsum) blog posts; not video categories."
+    },
+    {
+      "id": 5,
+      "count": 3,
+      "link": "https://womenstvchannel.com/category/innovation/",
+      "name": "Innovation",
+      "slug": "innovation",
+      "note": "Attached only to theme-demo (Lorem Ipsum) blog posts; not video categories."
+    },
+    {
+      "id": 6,
+      "count": 0,
+      "link": "https://womenstvchannel.com/category/uncategorized/",
+      "name": "Uncategorized",
+      "slug": "uncategorized",
+      "note": "Attached only to theme-demo (Lorem Ipsum) blog posts; not video categories."
+    }
+  ],
+  "wordpress_posts": [
+    {
+      "id": 360,
+      "slug": "pellentesque-adipiscing-commodo",
+      "title": "Pellentesque Adipiscing Commodo",
+      "date_gmt": "2024-02-08T14:07:58",
+      "link": "https://womenstvchannel.com/pellentesque-adipiscing-commodo/",
+      "note": "Theme-demo placeholder content (Lorem Ipsum)."
+    },
+    {
+      "id": 357,
+      "slug": "sodales-eusem-integer-vitae-justo",
+      "title": "Sodales Eusem Integer Vitae Justo",
+      "date_gmt": "2024-02-08T14:07:31",
+      "link": "https://womenstvchannel.com/sodales-eusem-integer-vitae-justo/",
+      "note": "Theme-demo placeholder content (Lorem Ipsum)."
+    },
+    {
+      "id": 354,
+      "slug": "diam-donec-adipiscing-risus",
+      "title": "Diam Donec Adipiscing Risus",
+      "date_gmt": "2024-02-08T14:06:29",
+      "link": "https://womenstvchannel.com/diam-donec-adipiscing-risus/",
+      "note": "Theme-demo placeholder content (Lorem Ipsum)."
+    },
+    {
+      "id": 351,
+      "slug": "neque-aliquam-vestibulum-corbi",
+      "title": "Neque Aliquam Vestibulum Corbi",
+      "date_gmt": "2024-02-08T14:05:56",
+      "link": "https://womenstvchannel.com/neque-aliquam-vestibulum-corbi/",
+      "note": "Theme-demo placeholder content (Lorem Ipsum)."
+    },
+    {
+      "id": 348,
+      "slug": "orci-acuctor-ougue-mauris-bugue",
+      "title": "Orci Acuctor Ougue Mauris Bugue",
+      "date_gmt": "2024-02-08T14:05:25",
+      "link": "https://womenstvchannel.com/orci-acuctor-ougue-mauris-bugue/",
+      "note": "Theme-demo placeholder content (Lorem Ipsum)."
+    },
+    {
+      "id": 345,
+      "slug": "bibendum-tristique-egestas-quis",
+      "title": "Bibendum Tristique Egestas Quis",
+      "date_gmt": "2024-02-08T14:04:49",
+      "link": "https://womenstvchannel.com/bibendum-tristique-egestas-quis/",
+      "note": "Theme-demo placeholder content (Lorem Ipsum)."
+    },
+    {
+      "id": 342,
+      "slug": "diam-vulputate-pharetra-sitamet",
+      "title": "Diam Vulputate Pharetra Sitamet",
+      "date_gmt": "2024-02-08T14:04:15",
+      "link": "https://womenstvchannel.com/diam-vulputate-pharetra-sitamet/",
+      "note": "Theme-demo placeholder content (Lorem Ipsum)."
+    },
+    {
+      "id": 339,
+      "slug": "commodo-nulla-facilisi-vehicula",
+      "title": "Commodo Nulla Facilisi Vehicula",
+      "date_gmt": "2024-02-08T14:03:45",
+      "link": "https://womenstvchannel.com/commodo-nulla-facilisi-vehicula/",
+      "note": "Theme-demo placeholder content (Lorem Ipsum)."
+    },
+    {
+      "id": 336,
+      "slug": "tortor-pretium-viverra-suspendisse",
+      "title": "Tortor Pretium Viverra Suspendisse",
+      "date_gmt": "2024-02-08T14:03:14",
+      "link": "https://womenstvchannel.com/tortor-pretium-viverra-suspendisse/",
+      "note": "Theme-demo placeholder content (Lorem Ipsum)."
+    },
+    {
+      "id": 333,
+      "slug": "malesuada-fames-acturpis-egestas",
+      "title": "Malesuada Fames Acturpis Egestas",
+      "date_gmt": "2024-02-08T14:02:34",
+      "link": "https://womenstvchannel.com/malesuada-fames-acturpis-egestas/",
+      "note": "Theme-demo placeholder content (Lorem Ipsum)."
+    }
+  ],
+  "pages": [
+    {
+      "id": 1609,
+      "slug": "all-video",
+      "title": "All Video",
+      "url": "https://womenstvchannel.com/all-video/",
+      "date_gmt": "2026-02-10T10:13:35",
+      "modified_gmt": "2026-02-10T10:31:09"
+    },
+    {
+      "id": 1607,
+      "slug": "terms-condition",
+      "title": "Terms & Condition",
+      "url": "https://womenstvchannel.com/terms-condition/",
+      "date_gmt": "2026-02-10T10:12:28",
+      "modified_gmt": "2026-02-10T11:01:26"
+    },
+    {
+      "id": 1604,
+      "slug": "privacy-policy-2",
+      "title": "Privacy Policy",
+      "url": "https://womenstvchannel.com/privacy-policy-2/",
+      "date_gmt": "2026-02-10T10:11:46",
+      "modified_gmt": "2026-04-17T08:33:26"
+    },
+    {
+      "id": 1539,
+      "slug": "categories",
+      "title": "Categories",
+      "url": "https://womenstvchannel.com/categories/",
+      "date_gmt": "2025-10-07T05:47:27",
+      "modified_gmt": "2025-10-07T05:47:28"
+    },
+    {
+      "id": 1511,
+      "slug": "short-stories",
+      "title": "Short Stories",
+      "url": "https://womenstvchannel.com/short-stories/",
+      "date_gmt": "2025-10-07T05:33:20",
+      "modified_gmt": "2025-10-07T05:33:20"
+    },
+    {
+      "id": 1509,
+      "slug": "small-web-series",
+      "title": "Small Web Series",
+      "url": "https://womenstvchannel.com/small-web-series/",
+      "date_gmt": "2025-10-07T05:32:51",
+      "modified_gmt": "2025-10-07T05:32:51"
+    },
+    {
+      "id": 1507,
+      "slug": "education-for-all",
+      "title": "Education For All",
+      "url": "https://womenstvchannel.com/education-for-all/",
+      "date_gmt": "2025-10-07T05:32:17",
+      "modified_gmt": "2025-10-07T05:32:18"
+    },
+    {
+      "id": 1505,
+      "slug": "documentry",
+      "title": "Documentry",
+      "url": "https://womenstvchannel.com/documentry/",
+      "date_gmt": "2025-10-07T05:31:42",
+      "modified_gmt": "2025-10-07T05:31:42"
+    },
+    {
+      "id": 1503,
+      "slug": "talk-show",
+      "title": "Talk Show",
+      "url": "https://womenstvchannel.com/talk-show/",
+      "date_gmt": "2025-10-07T05:31:19",
+      "modified_gmt": "2025-10-07T05:31:20"
+    },
+    {
+      "id": 1501,
+      "slug": "blockbuster-of-india",
+      "title": "Blockbuster Of India",
+      "url": "https://womenstvchannel.com/blockbuster-of-india/",
+      "date_gmt": "2025-10-07T05:30:54",
+      "modified_gmt": "2025-10-07T05:30:54"
+    },
+    {
+      "id": 1499,
+      "slug": "daily-drama",
+      "title": "Daily Drama",
+      "url": "https://womenstvchannel.com/daily-drama/",
+      "date_gmt": "2025-10-07T05:30:07",
+      "modified_gmt": "2025-10-07T05:30:25"
+    },
+    {
+      "id": 1497,
+      "slug": "inspiring-life",
+      "title": "Inspiring Life",
+      "url": "https://womenstvchannel.com/inspiring-life/",
+      "date_gmt": "2025-10-07T05:29:35",
+      "modified_gmt": "2025-10-07T05:29:44"
+    },
+    {
+      "id": 1494,
+      "slug": "fun-and-masti",
+      "title": "Fun and Masti",
+      "url": "https://womenstvchannel.com/fun-and-masti/",
+      "date_gmt": "2025-10-07T05:28:20",
+      "modified_gmt": "2025-10-07T05:28:20"
+    },
+    {
+      "id": 1491,
+      "slug": "womens-tv-show",
+      "title": "Women’s Tv Show",
+      "url": "https://womenstvchannel.com/womens-tv-show/",
+      "date_gmt": "2025-10-07T05:24:57",
+      "modified_gmt": "2025-10-07T05:29:13"
+    },
+    {
+      "id": 1038,
+      "slug": "contact",
+      "title": "Contact",
+      "url": "https://womenstvchannel.com/contact/",
+      "date_gmt": "2024-02-10T13:43:18",
+      "modified_gmt": "2024-02-10T13:43:18"
+    },
+    {
+      "id": 1034,
+      "slug": "about-us",
+      "title": "About Us",
+      "url": "https://womenstvchannel.com/about-us/",
+      "date_gmt": "2024-02-10T13:42:35",
+      "modified_gmt": "2026-02-10T11:05:05"
+    },
+    {
+      "id": 565,
+      "slug": "home",
+      "title": "Home",
+      "url": "https://womenstvchannel.com/",
+      "date_gmt": "2024-02-09T10:51:12",
+      "modified_gmt": "2026-05-11T07:08:49"
+    },
+    {
+      "id": 14,
+      "slug": "news",
+      "title": "News",
+      "url": "https://womenstvchannel.com/news/",
+      "date_gmt": "2024-01-29T16:48:15",
+      "modified_gmt": "2024-01-29T16:48:15"
+    }
+  ],
+  "videos": [
+    {
+      "youtube_id": "YVy2jhgsd6I",
+      "watch_url": "https://www.youtube.com/watch?v=YVy2jhgsd6I",
+      "embed_url": "https://www.youtube.com/embed/YVy2jhgsd6I",
+      "title": "Women's TV Channel Promotion Byte By Pooja Jaiswal",
+      "title_source": "youtube_oembed",
+      "oembed_status": 200,
+      "embeddable_per_oembed": true,
+      "channel": {
+        "name": "Women's TV Channel",
+        "url": "https://www.youtube.com/@womenstvchannel8017",
+        "channel_id": "UC8ZbQ9zpqhOjYSzqBAIlFBw"
+      },
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/YVy2jhgsd6I/default.jpg",
+          "available": true
+        },
+        "mqdefault": {
+          "url": "https://i.ytimg.com/vi/YVy2jhgsd6I/mqdefault.jpg",
+          "available": true
+        },
+        "hqdefault": {
+          "url": "https://i.ytimg.com/vi/YVy2jhgsd6I/hqdefault.jpg",
+          "available": true
+        },
+        "sddefault": {
+          "url": "https://i.ytimg.com/vi/YVy2jhgsd6I/sddefault.jpg",
+          "available": true
+        },
+        "maxresdefault": {
+          "url": "https://i.ytimg.com/vi/YVy2jhgsd6I/maxresdefault.jpg",
+          "available": true
+        }
+      },
+      "published_at": null,
+      "description": null,
+      "view_count_snapshot": null,
+      "metadata_source": null,
+      "duration_seconds": null,
+      "duration_note": "Not available without YouTube Data API v3 (videos.list contentDetails).",
+      "website_category": null,
+      "website_category_note": "Website assigns categories only via homepage row titles (see website_placements).",
+      "website_placements": [
+        {
+          "page": "https://womenstvchannel.com/",
+          "section": "Homepage row: 20s Show",
+          "position": 2,
+          "badge": "NEW SEASON"
+        },
+        {
+          "page": "https://womenstvchannel.com/all-video/",
+          "section": "All Video grid",
+          "position": 1
+        }
+      ]
+    },
+    {
+      "youtube_id": "LucvPR9TwUc",
+      "watch_url": "https://www.youtube.com/watch?v=LucvPR9TwUc",
+      "embed_url": "https://www.youtube.com/embed/LucvPR9TwUc",
+      "title": "SWAPNIL JOSHI",
+      "title_source": "youtube_oembed",
+      "oembed_status": 200,
+      "embeddable_per_oembed": true,
+      "channel": {
+        "name": "Women's TV Channel",
+        "url": "https://www.youtube.com/@womenstvchannel8017",
+        "channel_id": "UC8ZbQ9zpqhOjYSzqBAIlFBw"
+      },
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/LucvPR9TwUc/default.jpg",
+          "available": true
+        },
+        "mqdefault": {
+          "url": "https://i.ytimg.com/vi/LucvPR9TwUc/mqdefault.jpg",
+          "available": true
+        },
+        "hqdefault": {
+          "url": "https://i.ytimg.com/vi/LucvPR9TwUc/hqdefault.jpg",
+          "available": true
+        },
+        "sddefault": {
+          "url": "https://i.ytimg.com/vi/LucvPR9TwUc/sddefault.jpg",
+          "available": true
+        },
+        "maxresdefault": {
+          "url": "https://i.ytimg.com/vi/LucvPR9TwUc/maxresdefault.jpg",
+          "available": true
+        }
+      },
+      "published_at": null,
+      "description": null,
+      "view_count_snapshot": null,
+      "metadata_source": null,
+      "duration_seconds": null,
+      "duration_note": "Not available without YouTube Data API v3 (videos.list contentDetails).",
+      "website_category": null,
+      "website_category_note": "Website assigns categories only via homepage row titles (see website_placements).",
+      "website_placements": [
+        {
+          "page": "https://womenstvchannel.com/",
+          "section": "Homepage hero (muted autoplay loop)",
+          "position": 1
+        },
+        {
+          "page": "https://womenstvchannel.com/",
+          "section": "Homepage row: 20s Show",
+          "position": 1,
+          "badge": "NEW"
+        },
+        {
+          "page": "https://womenstvchannel.com/all-video/",
+          "section": "All Video grid",
+          "position": 2
+        }
+      ]
+    },
+    {
+      "youtube_id": "7CyoXmA4hL0",
+      "watch_url": "https://www.youtube.com/watch?v=7CyoXmA4hL0",
+      "embed_url": "https://www.youtube.com/embed/7CyoXmA4hL0",
+      "title": "VJ pratiksha with swapnil joshi and pranali",
+      "title_source": "youtube_oembed",
+      "oembed_status": 200,
+      "embeddable_per_oembed": true,
+      "channel": {
+        "name": "Women's TV Channel",
+        "url": "https://www.youtube.com/@womenstvchannel8017",
+        "channel_id": "UC8ZbQ9zpqhOjYSzqBAIlFBw"
+      },
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/7CyoXmA4hL0/default.jpg",
+          "available": true
+        },
+        "mqdefault": {
+          "url": "https://i.ytimg.com/vi/7CyoXmA4hL0/mqdefault.jpg",
+          "available": true
+        },
+        "hqdefault": {
+          "url": "https://i.ytimg.com/vi/7CyoXmA4hL0/hqdefault.jpg",
+          "available": true
+        },
+        "sddefault": {
+          "url": "https://i.ytimg.com/vi/7CyoXmA4hL0/sddefault.jpg",
+          "available": true
+        },
+        "maxresdefault": {
+          "url": "https://i.ytimg.com/vi/7CyoXmA4hL0/maxresdefault.jpg",
+          "available": true
+        }
+      },
+      "published_at": null,
+      "description": null,
+      "view_count_snapshot": null,
+      "metadata_source": null,
+      "duration_seconds": null,
+      "duration_note": "Not available without YouTube Data API v3 (videos.list contentDetails).",
+      "website_category": null,
+      "website_category_note": "Website assigns categories only via homepage row titles (see website_placements).",
+      "website_placements": [
+        {
+          "page": "https://womenstvchannel.com/",
+          "section": "Homepage row: 20s Show",
+          "position": 3,
+          "badge": "RECOMMENDED"
+        },
+        {
+          "page": "https://womenstvchannel.com/all-video/",
+          "section": "All Video grid",
+          "position": 3
+        }
+      ]
+    },
+    {
+      "youtube_id": "X0-3xLHjjrs",
+      "watch_url": "https://www.youtube.com/watch?v=X0-3xLHjjrs",
+      "embed_url": "https://www.youtube.com/embed/X0-3xLHjjrs",
+      "title": "Home sweet Home",
+      "title_source": "youtube_oembed",
+      "oembed_status": 200,
+      "embeddable_per_oembed": true,
+      "channel": {
+        "name": "Women's TV Channel",
+        "url": "https://www.youtube.com/@womenstvchannel8017",
+        "channel_id": "UC8ZbQ9zpqhOjYSzqBAIlFBw"
+      },
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/X0-3xLHjjrs/default.jpg",
+          "available": true
+        },
+        "mqdefault": {
+          "url": "https://i.ytimg.com/vi/X0-3xLHjjrs/mqdefault.jpg",
+          "available": true
+        },
+        "hqdefault": {
+          "url": "https://i.ytimg.com/vi/X0-3xLHjjrs/hqdefault.jpg",
+          "available": true
+        },
+        "sddefault": {
+          "url": "https://i.ytimg.com/vi/X0-3xLHjjrs/sddefault.jpg",
+          "available": true
+        },
+        "maxresdefault": {
+          "url": "https://i.ytimg.com/vi/X0-3xLHjjrs/maxresdefault.jpg",
+          "available": true
+        }
+      },
+      "published_at": null,
+      "description": null,
+      "view_count_snapshot": null,
+      "metadata_source": null,
+      "duration_seconds": null,
+      "duration_note": "Not available without YouTube Data API v3 (videos.list contentDetails).",
+      "website_category": null,
+      "website_category_note": "Website assigns categories only via homepage row titles (see website_placements).",
+      "website_placements": [
+        {
+          "page": "https://womenstvchannel.com/",
+          "section": "Homepage row: 20s Show",
+          "position": 4,
+          "badge": null
+        },
+        {
+          "page": "https://womenstvchannel.com/all-video/",
+          "section": "All Video grid",
+          "position": 4
+        }
+      ]
+    },
+    {
+      "youtube_id": "Bupoz45L4ns",
+      "watch_url": "https://www.youtube.com/watch?v=Bupoz45L4ns",
+      "embed_url": "https://www.youtube.com/embed/Bupoz45L4ns",
+      "title": "Tu Tithe Asaawe... Music Director - Dinesh Arjuna",
+      "title_source": "youtube_oembed",
+      "oembed_status": 200,
+      "embeddable_per_oembed": true,
+      "channel": {
+        "name": "Women's TV Channel",
+        "url": "https://www.youtube.com/@womenstvchannel8017",
+        "channel_id": "UC8ZbQ9zpqhOjYSzqBAIlFBw"
+      },
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/Bupoz45L4ns/default.jpg",
+          "available": true
+        },
+        "mqdefault": {
+          "url": "https://i.ytimg.com/vi/Bupoz45L4ns/mqdefault.jpg",
+          "available": true
+        },
+        "hqdefault": {
+          "url": "https://i.ytimg.com/vi/Bupoz45L4ns/hqdefault.jpg",
+          "available": true
+        },
+        "sddefault": {
+          "url": "https://i.ytimg.com/vi/Bupoz45L4ns/sddefault.jpg",
+          "available": true
+        },
+        "maxresdefault": {
+          "url": "https://i.ytimg.com/vi/Bupoz45L4ns/maxresdefault.jpg",
+          "available": true
+        }
+      },
+      "published_at": null,
+      "description": null,
+      "view_count_snapshot": null,
+      "metadata_source": null,
+      "duration_seconds": null,
+      "duration_note": "Not available without YouTube Data API v3 (videos.list contentDetails).",
+      "website_category": null,
+      "website_category_note": "Website assigns categories only via homepage row titles (see website_placements).",
+      "website_placements": [
+        {
+          "page": "https://womenstvchannel.com/",
+          "section": "Homepage row: 20s Show",
+          "position": 5,
+          "badge": null
+        },
+        {
+          "page": "https://womenstvchannel.com/all-video/",
+          "section": "All Video grid",
+          "position": 5
+        }
+      ]
+    },
+    {
+      "youtube_id": "NRlCzEMAXOQ",
+      "watch_url": "https://www.youtube.com/watch?v=NRlCzEMAXOQ",
+      "embed_url": "https://www.youtube.com/embed/NRlCzEMAXOQ",
+      "title": "Tu Tithe Asaawe",
+      "title_source": "youtube_oembed",
+      "oembed_status": 200,
+      "embeddable_per_oembed": true,
+      "channel": {
+        "name": "Women's TV Channel",
+        "url": "https://www.youtube.com/@womenstvchannel8017",
+        "channel_id": "UC8ZbQ9zpqhOjYSzqBAIlFBw"
+      },
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/NRlCzEMAXOQ/default.jpg",
+          "available": true
+        },
+        "mqdefault": {
+          "url": "https://i.ytimg.com/vi/NRlCzEMAXOQ/mqdefault.jpg",
+          "available": true
+        },
+        "hqdefault": {
+          "url": "https://i.ytimg.com/vi/NRlCzEMAXOQ/hqdefault.jpg",
+          "available": true
+        },
+        "sddefault": {
+          "url": "https://i.ytimg.com/vi/NRlCzEMAXOQ/sddefault.jpg",
+          "available": true
+        },
+        "maxresdefault": {
+          "url": "https://i.ytimg.com/vi/NRlCzEMAXOQ/maxresdefault.jpg",
+          "available": false
+        }
+      },
+      "published_at": null,
+      "description": null,
+      "view_count_snapshot": null,
+      "metadata_source": null,
+      "duration_seconds": null,
+      "duration_note": "Not available without YouTube Data API v3 (videos.list contentDetails).",
+      "website_category": null,
+      "website_category_note": "Website assigns categories only via homepage row titles (see website_placements).",
+      "website_placements": [
+        {
+          "page": "https://womenstvchannel.com/",
+          "section": "Homepage row: 20s Show",
+          "position": 6,
+          "badge": null
+        },
+        {
+          "page": "https://womenstvchannel.com/all-video/",
+          "section": "All Video grid",
+          "position": 6
+        }
+      ]
+    },
+    {
+      "youtube_id": "1mTuirUemrk",
+      "watch_url": "https://www.youtube.com/watch?v=1mTuirUemrk",
+      "embed_url": "https://www.youtube.com/embed/1mTuirUemrk",
+      "title": "Tu Tithe Asaawe...  Producer - Ganesh Patil",
+      "title_source": "youtube_oembed",
+      "oembed_status": 200,
+      "embeddable_per_oembed": true,
+      "channel": {
+        "name": "Women's TV Channel",
+        "url": "https://www.youtube.com/@womenstvchannel8017",
+        "channel_id": "UC8ZbQ9zpqhOjYSzqBAIlFBw"
+      },
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/1mTuirUemrk/default.jpg",
+          "available": true
+        },
+        "mqdefault": {
+          "url": "https://i.ytimg.com/vi/1mTuirUemrk/mqdefault.jpg",
+          "available": true
+        },
+        "hqdefault": {
+          "url": "https://i.ytimg.com/vi/1mTuirUemrk/hqdefault.jpg",
+          "available": true
+        },
+        "sddefault": {
+          "url": "https://i.ytimg.com/vi/1mTuirUemrk/sddefault.jpg",
+          "available": true
+        },
+        "maxresdefault": {
+          "url": "https://i.ytimg.com/vi/1mTuirUemrk/maxresdefault.jpg",
+          "available": false
+        }
+      },
+      "published_at": null,
+      "description": null,
+      "view_count_snapshot": null,
+      "metadata_source": null,
+      "duration_seconds": null,
+      "duration_note": "Not available without YouTube Data API v3 (videos.list contentDetails).",
+      "website_category": null,
+      "website_category_note": "Website assigns categories only via homepage row titles (see website_placements).",
+      "website_placements": [
+        {
+          "page": "https://womenstvchannel.com/all-video/",
+          "section": "All Video grid",
+          "position": 7
+        }
+      ]
+    },
+    {
+      "youtube_id": "U1NiNYcN5Yg",
+      "watch_url": "https://www.youtube.com/watch?v=U1NiNYcN5Yg",
+      "embed_url": "https://www.youtube.com/embed/U1NiNYcN5Yg",
+      "title": "Tu Tithe Asaawe...  Actor- Vijay Patkar",
+      "title_source": "youtube_oembed",
+      "oembed_status": 200,
+      "embeddable_per_oembed": true,
+      "channel": {
+        "name": "Women's TV Channel",
+        "url": "https://www.youtube.com/@womenstvchannel8017",
+        "channel_id": "UC8ZbQ9zpqhOjYSzqBAIlFBw"
+      },
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/U1NiNYcN5Yg/default.jpg",
+          "available": true
+        },
+        "mqdefault": {
+          "url": "https://i.ytimg.com/vi/U1NiNYcN5Yg/mqdefault.jpg",
+          "available": true
+        },
+        "hqdefault": {
+          "url": "https://i.ytimg.com/vi/U1NiNYcN5Yg/hqdefault.jpg",
+          "available": true
+        },
+        "sddefault": {
+          "url": "https://i.ytimg.com/vi/U1NiNYcN5Yg/sddefault.jpg",
+          "available": true
+        },
+        "maxresdefault": {
+          "url": "https://i.ytimg.com/vi/U1NiNYcN5Yg/maxresdefault.jpg",
+          "available": true
+        }
+      },
+      "published_at": null,
+      "description": null,
+      "view_count_snapshot": null,
+      "metadata_source": null,
+      "duration_seconds": null,
+      "duration_note": "Not available without YouTube Data API v3 (videos.list contentDetails).",
+      "website_category": null,
+      "website_category_note": "Website assigns categories only via homepage row titles (see website_placements).",
+      "website_placements": [
+        {
+          "page": "https://womenstvchannel.com/all-video/",
+          "section": "All Video grid",
+          "position": 8
+        }
+      ]
+    },
+    {
+      "youtube_id": "Ucoh6S757Ms",
+      "watch_url": "https://www.youtube.com/watch?v=Ucoh6S757Ms",
+      "embed_url": "https://www.youtube.com/embed/Ucoh6S757Ms",
+      "title": "Tu Tithe Asaawe...  directed by Santosh Gayakwad",
+      "title_source": "youtube_oembed",
+      "oembed_status": 200,
+      "embeddable_per_oembed": true,
+      "channel": {
+        "name": "Women's TV Channel",
+        "url": "https://www.youtube.com/@womenstvchannel8017",
+        "channel_id": "UC8ZbQ9zpqhOjYSzqBAIlFBw"
+      },
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/Ucoh6S757Ms/default.jpg",
+          "available": true
+        },
+        "mqdefault": {
+          "url": "https://i.ytimg.com/vi/Ucoh6S757Ms/mqdefault.jpg",
+          "available": true
+        },
+        "hqdefault": {
+          "url": "https://i.ytimg.com/vi/Ucoh6S757Ms/hqdefault.jpg",
+          "available": true
+        },
+        "sddefault": {
+          "url": "https://i.ytimg.com/vi/Ucoh6S757Ms/sddefault.jpg",
+          "available": true
+        },
+        "maxresdefault": {
+          "url": "https://i.ytimg.com/vi/Ucoh6S757Ms/maxresdefault.jpg",
+          "available": false
+        }
+      },
+      "published_at": null,
+      "description": null,
+      "view_count_snapshot": null,
+      "metadata_source": null,
+      "duration_seconds": null,
+      "duration_note": "Not available without YouTube Data API v3 (videos.list contentDetails).",
+      "website_category": null,
+      "website_category_note": "Website assigns categories only via homepage row titles (see website_placements).",
+      "website_placements": [
+        {
+          "page": "https://womenstvchannel.com/all-video/",
+          "section": "All Video grid",
+          "position": 9
+        }
+      ]
+    },
+    {
+      "youtube_id": "MEZqdNl4CEo",
+      "watch_url": "https://www.youtube.com/watch?v=MEZqdNl4CEo",
+      "embed_url": "https://www.youtube.com/embed/MEZqdNl4CEo",
+      "title": "MRS NAGPUR  TAYARI  JEET KI",
+      "title_source": "youtube_oembed",
+      "oembed_status": 200,
+      "embeddable_per_oembed": true,
+      "channel": {
+        "name": "Women's TV Channel",
+        "url": "https://www.youtube.com/@womenstvchannel8017",
+        "channel_id": "UC8ZbQ9zpqhOjYSzqBAIlFBw"
+      },
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/MEZqdNl4CEo/default.jpg",
+          "available": true
+        },
+        "mqdefault": {
+          "url": "https://i.ytimg.com/vi/MEZqdNl4CEo/mqdefault.jpg",
+          "available": true
+        },
+        "hqdefault": {
+          "url": "https://i.ytimg.com/vi/MEZqdNl4CEo/hqdefault.jpg",
+          "available": true
+        },
+        "sddefault": {
+          "url": "https://i.ytimg.com/vi/MEZqdNl4CEo/sddefault.jpg",
+          "available": true
+        },
+        "maxresdefault": {
+          "url": "https://i.ytimg.com/vi/MEZqdNl4CEo/maxresdefault.jpg",
+          "available": true
+        }
+      },
+      "published_at": null,
+      "description": null,
+      "view_count_snapshot": null,
+      "metadata_source": null,
+      "duration_seconds": null,
+      "duration_note": "Not available without YouTube Data API v3 (videos.list contentDetails).",
+      "website_category": null,
+      "website_category_note": "Website assigns categories only via homepage row titles (see website_placements).",
+      "website_placements": [
+        {
+          "page": "https://womenstvchannel.com/all-video/",
+          "section": "All Video grid",
+          "position": 10
+        }
+      ]
+    },
+    {
+      "youtube_id": "YtWtm92B7Rs",
+      "watch_url": "https://www.youtube.com/watch?v=YtWtm92B7Rs",
+      "embed_url": "https://www.youtube.com/embed/YtWtm92B7Rs",
+      "title": "MRS NAGPUR TAYARI JEET KI  WITH DR.SUNITA YADAV AND VJ RUTUJA",
+      "title_source": "youtube_oembed",
+      "oembed_status": 200,
+      "embeddable_per_oembed": true,
+      "channel": {
+        "name": "Women's TV Channel",
+        "url": "https://www.youtube.com/@womenstvchannel8017",
+        "channel_id": "UC8ZbQ9zpqhOjYSzqBAIlFBw"
+      },
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/YtWtm92B7Rs/default.jpg",
+          "available": true
+        },
+        "mqdefault": {
+          "url": "https://i.ytimg.com/vi/YtWtm92B7Rs/mqdefault.jpg",
+          "available": true
+        },
+        "hqdefault": {
+          "url": "https://i.ytimg.com/vi/YtWtm92B7Rs/hqdefault.jpg",
+          "available": true
+        },
+        "sddefault": {
+          "url": "https://i.ytimg.com/vi/YtWtm92B7Rs/sddefault.jpg",
+          "available": true
+        },
+        "maxresdefault": {
+          "url": "https://i.ytimg.com/vi/YtWtm92B7Rs/maxresdefault.jpg",
+          "available": true
+        }
+      },
+      "published_at": null,
+      "description": null,
+      "view_count_snapshot": null,
+      "metadata_source": null,
+      "duration_seconds": null,
+      "duration_note": "Not available without YouTube Data API v3 (videos.list contentDetails).",
+      "website_category": null,
+      "website_category_note": "Website assigns categories only via homepage row titles (see website_placements).",
+      "website_placements": [
+        {
+          "page": "https://womenstvchannel.com/all-video/",
+          "section": "All Video grid",
+          "position": 11
+        }
+      ]
+    },
+    {
+      "youtube_id": "nTPzXiQ1fmA",
+      "watch_url": "https://www.youtube.com/watch?v=nTPzXiQ1fmA",
+      "embed_url": "https://www.youtube.com/embed/nTPzXiQ1fmA",
+      "title": "MRS NAGPUR2018 TAYARI JEET KI",
+      "title_source": "youtube_oembed",
+      "oembed_status": 200,
+      "embeddable_per_oembed": true,
+      "channel": {
+        "name": "Women's TV Channel",
+        "url": "https://www.youtube.com/@womenstvchannel8017",
+        "channel_id": "UC8ZbQ9zpqhOjYSzqBAIlFBw"
+      },
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/nTPzXiQ1fmA/default.jpg",
+          "available": true
+        },
+        "mqdefault": {
+          "url": "https://i.ytimg.com/vi/nTPzXiQ1fmA/mqdefault.jpg",
+          "available": true
+        },
+        "hqdefault": {
+          "url": "https://i.ytimg.com/vi/nTPzXiQ1fmA/hqdefault.jpg",
+          "available": true
+        },
+        "sddefault": {
+          "url": "https://i.ytimg.com/vi/nTPzXiQ1fmA/sddefault.jpg",
+          "available": true
+        },
+        "maxresdefault": {
+          "url": "https://i.ytimg.com/vi/nTPzXiQ1fmA/maxresdefault.jpg",
+          "available": true
+        }
+      },
+      "published_at": null,
+      "description": null,
+      "view_count_snapshot": null,
+      "metadata_source": null,
+      "duration_seconds": null,
+      "duration_note": "Not available without YouTube Data API v3 (videos.list contentDetails).",
+      "website_category": null,
+      "website_category_note": "Website assigns categories only via homepage row titles (see website_placements).",
+      "website_placements": [
+        {
+          "page": "https://womenstvchannel.com/all-video/",
+          "section": "All Video grid",
+          "position": 12
+        }
+      ]
+    },
+    {
+      "youtube_id": "31Vh7tXDEmE",
+      "watch_url": "https://www.youtube.com/watch?v=31Vh7tXDEmE",
+      "embed_url": "https://www.youtube.com/embed/31Vh7tXDEmE",
+      "title": "MRS.NAGPUR2018",
+      "title_source": "youtube_oembed",
+      "oembed_status": 200,
+      "embeddable_per_oembed": true,
+      "channel": {
+        "name": "Women's TV Channel",
+        "url": "https://www.youtube.com/@womenstvchannel8017",
+        "channel_id": "UC8ZbQ9zpqhOjYSzqBAIlFBw"
+      },
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/31Vh7tXDEmE/default.jpg",
+          "available": true
+        },
+        "mqdefault": {
+          "url": "https://i.ytimg.com/vi/31Vh7tXDEmE/mqdefault.jpg",
+          "available": true
+        },
+        "hqdefault": {
+          "url": "https://i.ytimg.com/vi/31Vh7tXDEmE/hqdefault.jpg",
+          "available": true
+        },
+        "sddefault": {
+          "url": "https://i.ytimg.com/vi/31Vh7tXDEmE/sddefault.jpg",
+          "available": true
+        },
+        "maxresdefault": {
+          "url": "https://i.ytimg.com/vi/31Vh7tXDEmE/maxresdefault.jpg",
+          "available": true
+        }
+      },
+      "published_at": null,
+      "description": null,
+      "view_count_snapshot": null,
+      "metadata_source": null,
+      "duration_seconds": null,
+      "duration_note": "Not available without YouTube Data API v3 (videos.list contentDetails).",
+      "website_category": null,
+      "website_category_note": "Website assigns categories only via homepage row titles (see website_placements).",
+      "website_placements": [
+        {
+          "page": "https://womenstvchannel.com/all-video/",
+          "section": "All Video grid",
+          "position": 13
+        }
+      ]
+    },
+    {
+      "youtube_id": "A1p3nqlGhVw",
+      "watch_url": "https://www.youtube.com/watch?v=A1p3nqlGhVw",
+      "embed_url": "https://www.youtube.com/embed/A1p3nqlGhVw",
+      "title": "MRS.NAGPUR2018",
+      "title_source": "youtube_oembed",
+      "oembed_status": 200,
+      "embeddable_per_oembed": true,
+      "channel": {
+        "name": "Women's TV Channel",
+        "url": "https://www.youtube.com/@womenstvchannel8017",
+        "channel_id": "UC8ZbQ9zpqhOjYSzqBAIlFBw"
+      },
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/A1p3nqlGhVw/default.jpg",
+          "available": true
+        },
+        "mqdefault": {
+          "url": "https://i.ytimg.com/vi/A1p3nqlGhVw/mqdefault.jpg",
+          "available": true
+        },
+        "hqdefault": {
+          "url": "https://i.ytimg.com/vi/A1p3nqlGhVw/hqdefault.jpg",
+          "available": true
+        },
+        "sddefault": {
+          "url": "https://i.ytimg.com/vi/A1p3nqlGhVw/sddefault.jpg",
+          "available": true
+        },
+        "maxresdefault": {
+          "url": "https://i.ytimg.com/vi/A1p3nqlGhVw/maxresdefault.jpg",
+          "available": false
+        }
+      },
+      "published_at": null,
+      "description": null,
+      "view_count_snapshot": null,
+      "metadata_source": null,
+      "duration_seconds": null,
+      "duration_note": "Not available without YouTube Data API v3 (videos.list contentDetails).",
+      "website_category": null,
+      "website_category_note": "Website assigns categories only via homepage row titles (see website_placements).",
+      "website_placements": [
+        {
+          "page": "https://womenstvchannel.com/all-video/",
+          "section": "All Video grid",
+          "position": 14
+        }
+      ]
+    },
+    {
+      "youtube_id": "5eGNIwAepnQ",
+      "watch_url": "https://www.youtube.com/watch?v=5eGNIwAepnQ",
+      "embed_url": "https://www.youtube.com/embed/5eGNIwAepnQ",
+      "title": "AAROGYADHAM HOSPITAL NAGPUR",
+      "title_source": "youtube_oembed",
+      "oembed_status": 200,
+      "embeddable_per_oembed": true,
+      "channel": {
+        "name": "Women's TV Channel",
+        "url": "https://www.youtube.com/@womenstvchannel8017",
+        "channel_id": "UC8ZbQ9zpqhOjYSzqBAIlFBw"
+      },
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/5eGNIwAepnQ/default.jpg",
+          "available": true
+        },
+        "mqdefault": {
+          "url": "https://i.ytimg.com/vi/5eGNIwAepnQ/mqdefault.jpg",
+          "available": true
+        },
+        "hqdefault": {
+          "url": "https://i.ytimg.com/vi/5eGNIwAepnQ/hqdefault.jpg",
+          "available": true
+        },
+        "sddefault": {
+          "url": "https://i.ytimg.com/vi/5eGNIwAepnQ/sddefault.jpg",
+          "available": true
+        },
+        "maxresdefault": {
+          "url": "https://i.ytimg.com/vi/5eGNIwAepnQ/maxresdefault.jpg",
+          "available": false
+        }
+      },
+      "published_at": null,
+      "description": null,
+      "view_count_snapshot": null,
+      "metadata_source": null,
+      "duration_seconds": null,
+      "duration_note": "Not available without YouTube Data API v3 (videos.list contentDetails).",
+      "website_category": null,
+      "website_category_note": "Website assigns categories only via homepage row titles (see website_placements).",
+      "website_placements": [
+        {
+          "page": "https://womenstvchannel.com/all-video/",
+          "section": "All Video grid",
+          "position": 15
+        }
+      ]
+    },
+    {
+      "youtube_id": "mSkMsLk7SIk",
+      "watch_url": "https://www.youtube.com/watch?v=mSkMsLk7SIk",
+      "embed_url": "https://www.youtube.com/embed/mSkMsLk7SIk",
+      "title": "MRS.NAGPUR2018",
+      "title_source": "youtube_oembed",
+      "oembed_status": 200,
+      "embeddable_per_oembed": true,
+      "channel": {
+        "name": "Women's TV Channel",
+        "url": "https://www.youtube.com/@womenstvchannel8017",
+        "channel_id": "UC8ZbQ9zpqhOjYSzqBAIlFBw"
+      },
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/mSkMsLk7SIk/default.jpg",
+          "available": true
+        },
+        "mqdefault": {
+          "url": "https://i.ytimg.com/vi/mSkMsLk7SIk/mqdefault.jpg",
+          "available": true
+        },
+        "hqdefault": {
+          "url": "https://i.ytimg.com/vi/mSkMsLk7SIk/hqdefault.jpg",
+          "available": true
+        },
+        "sddefault": {
+          "url": "https://i.ytimg.com/vi/mSkMsLk7SIk/sddefault.jpg",
+          "available": true
+        },
+        "maxresdefault": {
+          "url": "https://i.ytimg.com/vi/mSkMsLk7SIk/maxresdefault.jpg",
+          "available": true
+        }
+      },
+      "published_at": null,
+      "description": null,
+      "view_count_snapshot": null,
+      "metadata_source": null,
+      "duration_seconds": null,
+      "duration_note": "Not available without YouTube Data API v3 (videos.list contentDetails).",
+      "website_category": null,
+      "website_category_note": "Website assigns categories only via homepage row titles (see website_placements).",
+      "website_placements": [
+        {
+          "page": "https://womenstvchannel.com/all-video/",
+          "section": "All Video grid",
+          "position": 16
+        }
+      ]
+    },
+    {
+      "youtube_id": "G82h3T5jGPI",
+      "watch_url": "https://www.youtube.com/watch?v=G82h3T5jGPI",
+      "embed_url": "https://www.youtube.com/embed/G82h3T5jGPI",
+      "title": "MRS.NAGPUR2018",
+      "title_source": "youtube_oembed",
+      "oembed_status": 200,
+      "embeddable_per_oembed": true,
+      "channel": {
+        "name": "Women's TV Channel",
+        "url": "https://www.youtube.com/@womenstvchannel8017",
+        "channel_id": "UC8ZbQ9zpqhOjYSzqBAIlFBw"
+      },
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/G82h3T5jGPI/default.jpg",
+          "available": true
+        },
+        "mqdefault": {
+          "url": "https://i.ytimg.com/vi/G82h3T5jGPI/mqdefault.jpg",
+          "available": true
+        },
+        "hqdefault": {
+          "url": "https://i.ytimg.com/vi/G82h3T5jGPI/hqdefault.jpg",
+          "available": true
+        },
+        "sddefault": {
+          "url": "https://i.ytimg.com/vi/G82h3T5jGPI/sddefault.jpg",
+          "available": true
+        },
+        "maxresdefault": {
+          "url": "https://i.ytimg.com/vi/G82h3T5jGPI/maxresdefault.jpg",
+          "available": true
+        }
+      },
+      "published_at": "2018-10-16T09:21:44+00:00",
+      "description": "MRS.NAGPUR TAYARI JEET KI VJ RUTUJA WITH RANI BISEN",
+      "view_count_snapshot": 69,
+      "metadata_source": "youtube_channel_rss",
+      "duration_seconds": null,
+      "duration_note": "Not available without YouTube Data API v3 (videos.list contentDetails).",
+      "website_category": null,
+      "website_category_note": "Website assigns categories only via homepage row titles (see website_placements).",
+      "website_placements": [
+        {
+          "page": "https://womenstvchannel.com/all-video/",
+          "section": "All Video grid",
+          "position": 17
+        }
+      ]
+    },
+    {
+      "youtube_id": "FwcguKnf9Yo",
+      "watch_url": "https://www.youtube.com/watch?v=FwcguKnf9Yo",
+      "embed_url": "https://www.youtube.com/embed/FwcguKnf9Yo",
+      "title": "Mrs.Nagpur 2018",
+      "title_source": "youtube_oembed",
+      "oembed_status": 200,
+      "embeddable_per_oembed": true,
+      "channel": {
+        "name": "Women's TV Channel",
+        "url": "https://www.youtube.com/@womenstvchannel8017",
+        "channel_id": "UC8ZbQ9zpqhOjYSzqBAIlFBw"
+      },
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/FwcguKnf9Yo/default.jpg",
+          "available": true
+        },
+        "mqdefault": {
+          "url": "https://i.ytimg.com/vi/FwcguKnf9Yo/mqdefault.jpg",
+          "available": true
+        },
+        "hqdefault": {
+          "url": "https://i.ytimg.com/vi/FwcguKnf9Yo/hqdefault.jpg",
+          "available": true
+        },
+        "sddefault": {
+          "url": "https://i.ytimg.com/vi/FwcguKnf9Yo/sddefault.jpg",
+          "available": true
+        },
+        "maxresdefault": {
+          "url": "https://i.ytimg.com/vi/FwcguKnf9Yo/maxresdefault.jpg",
+          "available": true
+        }
+      },
+      "published_at": "2018-12-05T11:22:41+00:00",
+      "description": "TAYARI  JEET KI VJ RUTUJA WITH SONU SOOD",
+      "view_count_snapshot": 171,
+      "metadata_source": "youtube_channel_rss",
+      "duration_seconds": null,
+      "duration_note": "Not available without YouTube Data API v3 (videos.list contentDetails).",
+      "website_category": null,
+      "website_category_note": "Website assigns categories only via homepage row titles (see website_placements).",
+      "website_placements": [
+        {
+          "page": "https://womenstvchannel.com/all-video/",
+          "section": "All Video grid",
+          "position": 18
+        }
+      ]
+    },
+    {
+      "youtube_id": "ILGtquny8E8",
+      "watch_url": "https://www.youtube.com/watch?v=ILGtquny8E8",
+      "embed_url": "https://www.youtube.com/embed/ILGtquny8E8",
+      "title": "MRS NAGPUR 2018",
+      "title_source": "youtube_oembed",
+      "oembed_status": 200,
+      "embeddable_per_oembed": true,
+      "channel": {
+        "name": "Women's TV Channel",
+        "url": "https://www.youtube.com/@womenstvchannel8017",
+        "channel_id": "UC8ZbQ9zpqhOjYSzqBAIlFBw"
+      },
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/ILGtquny8E8/default.jpg",
+          "available": true
+        },
+        "mqdefault": {
+          "url": "https://i.ytimg.com/vi/ILGtquny8E8/mqdefault.jpg",
+          "available": true
+        },
+        "hqdefault": {
+          "url": "https://i.ytimg.com/vi/ILGtquny8E8/hqdefault.jpg",
+          "available": true
+        },
+        "sddefault": {
+          "url": "https://i.ytimg.com/vi/ILGtquny8E8/sddefault.jpg",
+          "available": true
+        },
+        "maxresdefault": {
+          "url": "https://i.ytimg.com/vi/ILGtquny8E8/maxresdefault.jpg",
+          "available": true
+        }
+      },
+      "published_at": "2018-12-05T11:49:54+00:00",
+      "description": "MRS NAGPUR TAYARI JEET KI VJ PRATIKSHA WITH MONIKA SAURKAR",
+      "view_count_snapshot": 216,
+      "metadata_source": "youtube_channel_rss",
+      "duration_seconds": null,
+      "duration_note": "Not available without YouTube Data API v3 (videos.list contentDetails).",
+      "website_category": null,
+      "website_category_note": "Website assigns categories only via homepage row titles (see website_placements).",
+      "website_placements": [
+        {
+          "page": "https://womenstvchannel.com/all-video/",
+          "section": "All Video grid",
+          "position": 19
+        }
+      ]
+    },
+    {
+      "youtube_id": "rR67AxPwHps",
+      "watch_url": "https://www.youtube.com/watch?v=rR67AxPwHps",
+      "embed_url": "https://www.youtube.com/embed/rR67AxPwHps",
+      "title": "Mrs.Nagpur 2018",
+      "title_source": "youtube_oembed",
+      "oembed_status": 200,
+      "embeddable_per_oembed": true,
+      "channel": {
+        "name": "Women's TV Channel",
+        "url": "https://www.youtube.com/@womenstvchannel8017",
+        "channel_id": "UC8ZbQ9zpqhOjYSzqBAIlFBw"
+      },
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/rR67AxPwHps/default.jpg",
+          "available": true
+        },
+        "mqdefault": {
+          "url": "https://i.ytimg.com/vi/rR67AxPwHps/mqdefault.jpg",
+          "available": true
+        },
+        "hqdefault": {
+          "url": "https://i.ytimg.com/vi/rR67AxPwHps/hqdefault.jpg",
+          "available": true
+        },
+        "sddefault": {
+          "url": "https://i.ytimg.com/vi/rR67AxPwHps/sddefault.jpg",
+          "available": true
+        },
+        "maxresdefault": {
+          "url": "https://i.ytimg.com/vi/rR67AxPwHps/maxresdefault.jpg",
+          "available": true
+        }
+      },
+      "published_at": "2018-12-06T06:37:11+00:00",
+      "description": "Mrs.Nagpur 2018  Tayari Jeet Ki VJ Rutuja with Neha Devgade",
+      "view_count_snapshot": 111,
+      "metadata_source": "youtube_channel_rss",
+      "duration_seconds": null,
+      "duration_note": "Not available without YouTube Data API v3 (videos.list contentDetails).",
+      "website_category": null,
+      "website_category_note": "Website assigns categories only via homepage row titles (see website_placements).",
+      "website_placements": [
+        {
+          "page": "https://womenstvchannel.com/all-video/",
+          "section": "All Video grid",
+          "position": 20
+        }
+      ]
+    },
+    {
+      "youtube_id": "iiF_iJ5KZzU",
+      "watch_url": "https://www.youtube.com/watch?v=iiF_iJ5KZzU",
+      "embed_url": "https://www.youtube.com/embed/iiF_iJ5KZzU",
+      "title": "CHAT CORNER :- VJ Rutuja with Marathi Actor Bhushan Pradhan",
+      "title_source": "youtube_oembed",
+      "oembed_status": 200,
+      "embeddable_per_oembed": true,
+      "channel": {
+        "name": "Women's TV Channel",
+        "url": "https://www.youtube.com/@womenstvchannel8017",
+        "channel_id": "UC8ZbQ9zpqhOjYSzqBAIlFBw"
+      },
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/iiF_iJ5KZzU/default.jpg",
+          "available": true
+        },
+        "mqdefault": {
+          "url": "https://i.ytimg.com/vi/iiF_iJ5KZzU/mqdefault.jpg",
+          "available": true
+        },
+        "hqdefault": {
+          "url": "https://i.ytimg.com/vi/iiF_iJ5KZzU/hqdefault.jpg",
+          "available": true
+        },
+        "sddefault": {
+          "url": "https://i.ytimg.com/vi/iiF_iJ5KZzU/sddefault.jpg",
+          "available": true
+        },
+        "maxresdefault": {
+          "url": "https://i.ytimg.com/vi/iiF_iJ5KZzU/maxresdefault.jpg",
+          "available": true
+        }
+      },
+      "published_at": "2018-12-06T07:33:07+00:00",
+      "description": "#bhushanpradhan #marathimulga #handsomeguy #moviepromotion #Tutitheasaave #liveloveshine #happytime #lovelytime #Rjrutuja #rutujakhedikar #vjrutuja",
+      "view_count_snapshot": 4818,
+      "metadata_source": "youtube_channel_rss",
+      "duration_seconds": null,
+      "duration_note": "Not available without YouTube Data API v3 (videos.list contentDetails).",
+      "website_category": null,
+      "website_category_note": "Website assigns categories only via homepage row titles (see website_placements).",
+      "website_placements": [
+        {
+          "page": "https://womenstvchannel.com/all-video/",
+          "section": "All Video grid",
+          "position": 21
+        }
+      ]
+    },
+    {
+      "youtube_id": "Ba926CzuOtg",
+      "watch_url": "https://www.youtube.com/watch?v=Ba926CzuOtg",
+      "embed_url": "https://www.youtube.com/embed/Ba926CzuOtg",
+      "title": "VJ Pratiksha with Bhushan Pradhan and Pallavi Patil",
+      "title_source": "youtube_oembed",
+      "oembed_status": 200,
+      "embeddable_per_oembed": true,
+      "channel": {
+        "name": "Women's TV Channel",
+        "url": "https://www.youtube.com/@womenstvchannel8017",
+        "channel_id": "UC8ZbQ9zpqhOjYSzqBAIlFBw"
+      },
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/Ba926CzuOtg/default.jpg",
+          "available": true
+        },
+        "mqdefault": {
+          "url": "https://i.ytimg.com/vi/Ba926CzuOtg/mqdefault.jpg",
+          "available": true
+        },
+        "hqdefault": {
+          "url": "https://i.ytimg.com/vi/Ba926CzuOtg/hqdefault.jpg",
+          "available": true
+        },
+        "sddefault": {
+          "url": "https://i.ytimg.com/vi/Ba926CzuOtg/sddefault.jpg",
+          "available": true
+        },
+        "maxresdefault": {
+          "url": "https://i.ytimg.com/vi/Ba926CzuOtg/maxresdefault.jpg",
+          "available": true
+        }
+      },
+      "published_at": "2018-12-06T08:06:44+00:00",
+      "description": "#Tu Tithe Asave#BhushanPradhan#Pallavi Patil#GKumarPatilentertainment#beyonce#bestrong",
+      "view_count_snapshot": 19248,
+      "metadata_source": "youtube_channel_rss",
+      "duration_seconds": null,
+      "duration_note": "Not available without YouTube Data API v3 (videos.list contentDetails).",
+      "website_category": null,
+      "website_category_note": "Website assigns categories only via homepage row titles (see website_placements).",
+      "website_placements": [
+        {
+          "page": "https://womenstvchannel.com/all-video/",
+          "section": "All Video grid",
+          "position": 22
+        }
+      ]
+    },
+    {
+      "youtube_id": "wX4lPKC9vXc",
+      "watch_url": "https://www.youtube.com/watch?v=wX4lPKC9vXc",
+      "embed_url": "https://www.youtube.com/embed/wX4lPKC9vXc",
+      "title": "Mrs India Universe  Dr.Reet Vidhani with VJ Rutuja",
+      "title_source": "youtube_oembed",
+      "oembed_status": 200,
+      "embeddable_per_oembed": true,
+      "channel": {
+        "name": "Women's TV Channel",
+        "url": "https://www.youtube.com/@womenstvchannel8017",
+        "channel_id": "UC8ZbQ9zpqhOjYSzqBAIlFBw"
+      },
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/wX4lPKC9vXc/default.jpg",
+          "available": true
+        },
+        "mqdefault": {
+          "url": "https://i.ytimg.com/vi/wX4lPKC9vXc/mqdefault.jpg",
+          "available": true
+        },
+        "hqdefault": {
+          "url": "https://i.ytimg.com/vi/wX4lPKC9vXc/hqdefault.jpg",
+          "available": true
+        },
+        "sddefault": {
+          "url": "https://i.ytimg.com/vi/wX4lPKC9vXc/sddefault.jpg",
+          "available": true
+        },
+        "maxresdefault": {
+          "url": "https://i.ytimg.com/vi/wX4lPKC9vXc/maxresdefault.jpg",
+          "available": true
+        }
+      },
+      "published_at": "2018-12-06T09:07:20+00:00",
+      "description": "WOMEN EMPOWERMENT \n#womenstvchannel #womesclub #womenepowermnt #selfconfidence #mrsindiauniverse #drreetvidhani #risetoshine",
+      "view_count_snapshot": 111,
+      "metadata_source": "youtube_channel_rss",
+      "duration_seconds": null,
+      "duration_note": "Not available without YouTube Data API v3 (videos.list contentDetails).",
+      "website_category": null,
+      "website_category_note": "Website assigns categories only via homepage row titles (see website_placements).",
+      "website_placements": [
+        {
+          "page": "https://womenstvchannel.com/all-video/",
+          "section": "All Video grid",
+          "position": 23
+        }
+      ]
+    },
+    {
+      "youtube_id": "904SZ_S-4MI",
+      "watch_url": "https://www.youtube.com/watch?v=904SZ_S-4MI",
+      "embed_url": "https://www.youtube.com/embed/904SZ_S-4MI",
+      "title": "Pallavi Patil",
+      "title_source": "youtube_oembed",
+      "oembed_status": 200,
+      "embeddable_per_oembed": true,
+      "channel": {
+        "name": "Women's TV Channel",
+        "url": "https://www.youtube.com/@womenstvchannel8017",
+        "channel_id": "UC8ZbQ9zpqhOjYSzqBAIlFBw"
+      },
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/904SZ_S-4MI/default.jpg",
+          "available": true
+        },
+        "mqdefault": {
+          "url": "https://i.ytimg.com/vi/904SZ_S-4MI/mqdefault.jpg",
+          "available": true
+        },
+        "hqdefault": {
+          "url": "https://i.ytimg.com/vi/904SZ_S-4MI/hqdefault.jpg",
+          "available": true
+        },
+        "sddefault": {
+          "url": "https://i.ytimg.com/vi/904SZ_S-4MI/sddefault.jpg",
+          "available": true
+        },
+        "maxresdefault": {
+          "url": "https://i.ytimg.com/vi/904SZ_S-4MI/maxresdefault.jpg",
+          "available": false
+        }
+      },
+      "published_at": "2018-12-08T07:08:25+00:00",
+      "description": "Download Women's TV Channel From Google Play Store Now  https://play.google.com/store/apps/details?id=com.ionicframework.tvshow829688",
+      "view_count_snapshot": 50463,
+      "metadata_source": "youtube_channel_rss",
+      "duration_seconds": null,
+      "duration_note": "Not available without YouTube Data API v3 (videos.list contentDetails).",
+      "website_category": null,
+      "website_category_note": "Website assigns categories only via homepage row titles (see website_placements).",
+      "website_placements": [
+        {
+          "page": "https://womenstvchannel.com/all-video/",
+          "section": "All Video grid",
+          "position": 24
+        }
+      ]
+    },
+    {
+      "youtube_id": "W7YEoUEVgVk",
+      "watch_url": "https://www.youtube.com/watch?v=W7YEoUEVgVk",
+      "embed_url": "https://www.youtube.com/embed/W7YEoUEVgVk",
+      "title": "Bhushan Pradhan",
+      "title_source": "youtube_oembed",
+      "oembed_status": 200,
+      "embeddable_per_oembed": true,
+      "channel": {
+        "name": "Women's TV Channel",
+        "url": "https://www.youtube.com/@womenstvchannel8017",
+        "channel_id": "UC8ZbQ9zpqhOjYSzqBAIlFBw"
+      },
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/W7YEoUEVgVk/default.jpg",
+          "available": true
+        },
+        "mqdefault": {
+          "url": "https://i.ytimg.com/vi/W7YEoUEVgVk/mqdefault.jpg",
+          "available": true
+        },
+        "hqdefault": {
+          "url": "https://i.ytimg.com/vi/W7YEoUEVgVk/hqdefault.jpg",
+          "available": true
+        },
+        "sddefault": {
+          "url": "https://i.ytimg.com/vi/W7YEoUEVgVk/sddefault.jpg",
+          "available": true
+        },
+        "maxresdefault": {
+          "url": "https://i.ytimg.com/vi/W7YEoUEVgVk/maxresdefault.jpg",
+          "available": false
+        }
+      },
+      "published_at": "2018-12-08T07:14:25+00:00",
+      "description": null,
+      "view_count_snapshot": 3660,
+      "metadata_source": "youtube_channel_rss",
+      "duration_seconds": null,
+      "duration_note": "Not available without YouTube Data API v3 (videos.list contentDetails).",
+      "website_category": null,
+      "website_category_note": "Website assigns categories only via homepage row titles (see website_placements).",
+      "website_placements": [
+        {
+          "page": "https://womenstvchannel.com/all-video/",
+          "section": "All Video grid",
+          "position": 25
+        }
+      ]
+    },
+    {
+      "youtube_id": "0ytk4rPxkL0",
+      "watch_url": "https://www.youtube.com/watch?v=0ytk4rPxkL0",
+      "embed_url": "https://www.youtube.com/embed/0ytk4rPxkL0",
+      "title": "Fun & masti with Women's by VJ Pratiksha",
+      "title_source": "youtube_oembed",
+      "oembed_status": 200,
+      "embeddable_per_oembed": true,
+      "channel": {
+        "name": "Women's TV Channel",
+        "url": "https://www.youtube.com/@womenstvchannel8017",
+        "channel_id": "UC8ZbQ9zpqhOjYSzqBAIlFBw"
+      },
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/0ytk4rPxkL0/default.jpg",
+          "available": true
+        },
+        "mqdefault": {
+          "url": "https://i.ytimg.com/vi/0ytk4rPxkL0/mqdefault.jpg",
+          "available": true
+        },
+        "hqdefault": {
+          "url": "https://i.ytimg.com/vi/0ytk4rPxkL0/hqdefault.jpg",
+          "available": true
+        },
+        "sddefault": {
+          "url": "https://i.ytimg.com/vi/0ytk4rPxkL0/sddefault.jpg",
+          "available": true
+        },
+        "maxresdefault": {
+          "url": "https://i.ytimg.com/vi/0ytk4rPxkL0/maxresdefault.jpg",
+          "available": true
+        }
+      },
+      "published_at": "2018-12-17T07:43:41+00:00",
+      "description": "Unnati Motors Present fun and masti with women's by VJ Pratiksha\nAn event by Women,s TV Channel",
+      "view_count_snapshot": 376,
+      "metadata_source": "youtube_channel_rss",
+      "duration_seconds": null,
+      "duration_note": "Not available without YouTube Data API v3 (videos.list contentDetails).",
+      "website_category": null,
+      "website_category_note": "Website assigns categories only via homepage row titles (see website_placements).",
+      "website_placements": [
+        {
+          "page": "https://womenstvchannel.com/all-video/",
+          "section": "All Video grid",
+          "position": 26
+        }
+      ]
+    },
+    {
+      "youtube_id": "lfPcsATD-Tw",
+      "watch_url": "https://www.youtube.com/watch?v=lfPcsATD-Tw",
+      "embed_url": "https://www.youtube.com/embed/lfPcsATD-Tw",
+      "title": "Mrs Nagpur Grand Final",
+      "title_source": "youtube_oembed",
+      "oembed_status": 200,
+      "embeddable_per_oembed": true,
+      "channel": {
+        "name": "Women's TV Channel",
+        "url": "https://www.youtube.com/@womenstvchannel8017",
+        "channel_id": "UC8ZbQ9zpqhOjYSzqBAIlFBw"
+      },
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/lfPcsATD-Tw/default.jpg",
+          "available": true
+        },
+        "mqdefault": {
+          "url": "https://i.ytimg.com/vi/lfPcsATD-Tw/mqdefault.jpg",
+          "available": true
+        },
+        "hqdefault": {
+          "url": "https://i.ytimg.com/vi/lfPcsATD-Tw/hqdefault.jpg",
+          "available": true
+        },
+        "sddefault": {
+          "url": "https://i.ytimg.com/vi/lfPcsATD-Tw/sddefault.jpg",
+          "available": true
+        },
+        "maxresdefault": {
+          "url": "https://i.ytimg.com/vi/lfPcsATD-Tw/maxresdefault.jpg",
+          "available": true
+        }
+      },
+      "published_at": "2019-01-29T12:41:07+00:00",
+      "description": "Get Ready For the Grand Final of Mrs. Nagpur Contest on Date 14 febraury. #womenstvchannelevent\nMrs Nagpur Donation Passes Available.. Contact :- Dr. Arpita Channe 8806565726, 8329026394  #MrsNagpur",
+      "view_count_snapshot": 1443,
+      "metadata_source": "youtube_channel_rss",
+      "duration_seconds": null,
+      "duration_note": "Not available without YouTube Data API v3 (videos.list contentDetails).",
+      "website_category": null,
+      "website_category_note": "Website assigns categories only via homepage row titles (see website_placements).",
+      "website_placements": [
+        {
+          "page": "https://womenstvchannel.com/all-video/",
+          "section": "All Video grid",
+          "position": 27
+        }
+      ]
+    },
+    {
+      "youtube_id": "c5ZVqJcMUkA",
+      "watch_url": "https://www.youtube.com/watch?v=c5ZVqJcMUkA",
+      "embed_url": "https://www.youtube.com/embed/c5ZVqJcMUkA",
+      "title": "WOMEN'S  TV",
+      "title_source": "youtube_oembed",
+      "oembed_status": 200,
+      "embeddable_per_oembed": true,
+      "channel": {
+        "name": "Women's TV Channel",
+        "url": "https://www.youtube.com/@womenstvchannel8017",
+        "channel_id": "UC8ZbQ9zpqhOjYSzqBAIlFBw"
+      },
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/c5ZVqJcMUkA/default.jpg",
+          "available": true
+        },
+        "mqdefault": {
+          "url": "https://i.ytimg.com/vi/c5ZVqJcMUkA/mqdefault.jpg",
+          "available": true
+        },
+        "hqdefault": {
+          "url": "https://i.ytimg.com/vi/c5ZVqJcMUkA/hqdefault.jpg",
+          "available": true
+        },
+        "sddefault": {
+          "url": "https://i.ytimg.com/vi/c5ZVqJcMUkA/sddefault.jpg",
+          "available": true
+        },
+        "maxresdefault": {
+          "url": "https://i.ytimg.com/vi/c5ZVqJcMUkA/maxresdefault.jpg",
+          "available": true
+        }
+      },
+      "published_at": "2019-03-11T09:56:43+00:00",
+      "description": null,
+      "view_count_snapshot": 616,
+      "metadata_source": "youtube_channel_rss",
+      "duration_seconds": null,
+      "duration_note": "Not available without YouTube Data API v3 (videos.list contentDetails).",
+      "website_category": null,
+      "website_category_note": "Website assigns categories only via homepage row titles (see website_placements).",
+      "website_placements": [
+        {
+          "page": "https://womenstvchannel.com/all-video/",
+          "section": "All Video grid",
+          "position": 28
+        }
+      ]
+    },
+    {
+      "youtube_id": "HBWDPEK5X4s",
+      "watch_url": "https://www.youtube.com/watch?v=HBWDPEK5X4s",
+      "embed_url": "https://www.youtube.com/embed/HBWDPEK5X4s",
+      "title": "LONDE JEWELLERS | JEWELLERY COLLECTIONS | NEW YEAR | WOMEN'S TV | NAGPUR CITY |",
+      "title_source": "youtube_oembed",
+      "oembed_status": 200,
+      "embeddable_per_oembed": true,
+      "channel": {
+        "name": "Women's TV Channel",
+        "url": "https://www.youtube.com/@womenstvchannel8017",
+        "channel_id": "UC8ZbQ9zpqhOjYSzqBAIlFBw"
+      },
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/HBWDPEK5X4s/default.jpg",
+          "available": true
+        },
+        "mqdefault": {
+          "url": "https://i.ytimg.com/vi/HBWDPEK5X4s/mqdefault.jpg",
+          "available": true
+        },
+        "hqdefault": {
+          "url": "https://i.ytimg.com/vi/HBWDPEK5X4s/hqdefault.jpg",
+          "available": true
+        },
+        "sddefault": {
+          "url": "https://i.ytimg.com/vi/HBWDPEK5X4s/sddefault.jpg",
+          "available": true
+        },
+        "maxresdefault": {
+          "url": "https://i.ytimg.com/vi/HBWDPEK5X4s/maxresdefault.jpg",
+          "available": true
+        }
+      },
+      "published_at": "2021-02-06T12:52:27+00:00",
+      "description": "Londe Jewellers is a very popular name in Jewelleries in Nagpur since 1992. Mr. Rajesh Londe is the Managing Director of The Londe Jewellers. They offer new varieties of jewellry in any style and at every price point. They also have a wide variety of antique as well as traditional jewellry.\nIn this new year, Londe Jewellers has brought a new collection of stone-studded jewellry is Traditional jewellery and Shahihar. Londe Jewellers also offer an exclusive variety of jewellery for every occasion like exclusively design engagement rings for weddings, beautifully crafted silver idols ideal for gifting, and platinum jewellery for women as well as men.\n..\nVideo by-  WOMENS TV Channel, Omkar Nagar, Nagpur.\nConcept- Sandeep Kamble \nVJ Pratiksha \nDirector- Abhinav Revatkar (Shivshakti Aryavrut)\n..\nfollow up on \nFacebook- women's tv channel\nInstagram-  channel womenstv\n\nplease like our video, subscribe to the channels & share",
+      "view_count_snapshot": 1494,
+      "metadata_source": "youtube_channel_rss",
+      "duration_seconds": null,
+      "duration_note": "Not available without YouTube Data API v3 (videos.list contentDetails).",
+      "website_category": null,
+      "website_category_note": "Website assigns categories only via homepage row titles (see website_placements).",
+      "website_placements": [
+        {
+          "page": "https://womenstvchannel.com/all-video/",
+          "section": "All Video grid",
+          "position": 29
+        }
+      ]
+    },
+    {
+      "youtube_id": "yAmwWNl2jWw",
+      "watch_url": "https://www.youtube.com/watch?v=yAmwWNl2jWw",
+      "embed_url": "https://www.youtube.com/embed/yAmwWNl2jWw",
+      "title": "Design Inside | Interior Designer | NAGPUR | Women's TV Channel | BUSINESS |",
+      "title_source": "youtube_oembed",
+      "oembed_status": 200,
+      "embeddable_per_oembed": true,
+      "channel": {
+        "name": "Women's TV Channel",
+        "url": "https://www.youtube.com/@womenstvchannel8017",
+        "channel_id": "UC8ZbQ9zpqhOjYSzqBAIlFBw"
+      },
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/yAmwWNl2jWw/default.jpg",
+          "available": true
+        },
+        "mqdefault": {
+          "url": "https://i.ytimg.com/vi/yAmwWNl2jWw/mqdefault.jpg",
+          "available": true
+        },
+        "hqdefault": {
+          "url": "https://i.ytimg.com/vi/yAmwWNl2jWw/hqdefault.jpg",
+          "available": true
+        },
+        "sddefault": {
+          "url": "https://i.ytimg.com/vi/yAmwWNl2jWw/sddefault.jpg",
+          "available": true
+        },
+        "maxresdefault": {
+          "url": "https://i.ytimg.com/vi/yAmwWNl2jWw/maxresdefault.jpg",
+          "available": true
+        }
+      },
+      "published_at": "2021-02-11T12:46:21+00:00",
+      "description": "Design Inside is a very renowned name in the Construction Industry since 2009. They are also present in various other cities- Chandrapur, Wardha, Pune, and Raipur. They're experts in designing and making a dream house for their clients as per their budget. It involves structural drawings and submission, elevation designing as per Exterior view, Construction, Interior works as per the customer needs. Mr. Vipin Kachore is the Managing Director and Dr. Nisha Kachore is Chairman and Head of the Interior Department. Apart from the Turnkey projects, they also handle various makeover projects as per the customer budget.\n..\nVideo by-  WOMENS TV Channel, Omkar Nagar, Nagpur.\nConcept- Sandeep Kamble \nVJ Pratiksha \nDirector- Abhinav Revatkar (Shivshakti Aryavrut)\n..\nfollow up on \nFacebook- women's tv channel\nInstagram-  channel womenstv\n\nplease like our video, subscribe to the channels & share",
+      "view_count_snapshot": 1021,
+      "metadata_source": "youtube_channel_rss",
+      "duration_seconds": null,
+      "duration_note": "Not available without YouTube Data API v3 (videos.list contentDetails).",
+      "website_category": null,
+      "website_category_note": "Website assigns categories only via homepage row titles (see website_placements).",
+      "website_placements": [
+        {
+          "page": "https://womenstvchannel.com/all-video/",
+          "section": "All Video grid",
+          "position": 30
+        }
+      ]
+    },
+    {
+      "youtube_id": "ujJI6dsAcJ8",
+      "watch_url": "https://www.youtube.com/watch?v=ujJI6dsAcJ8",
+      "embed_url": "https://www.youtube.com/embed/ujJI6dsAcJ8",
+      "title": "ANAGHA BEAUTY CLINIC |NAGPUR| SKIN TREATMENT | HAIR TRANSPLANT |WOMEN'S TV CHANNEL | COSMETOLOGISTS",
+      "title_source": "youtube_oembed",
+      "oembed_status": 200,
+      "embeddable_per_oembed": true,
+      "channel": {
+        "name": "Women's TV Channel",
+        "url": "https://www.youtube.com/@womenstvchannel8017",
+        "channel_id": "UC8ZbQ9zpqhOjYSzqBAIlFBw"
+      },
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/ujJI6dsAcJ8/default.jpg",
+          "available": true
+        },
+        "mqdefault": {
+          "url": "https://i.ytimg.com/vi/ujJI6dsAcJ8/mqdefault.jpg",
+          "available": true
+        },
+        "hqdefault": {
+          "url": "https://i.ytimg.com/vi/ujJI6dsAcJ8/hqdefault.jpg",
+          "available": true
+        },
+        "sddefault": {
+          "url": "https://i.ytimg.com/vi/ujJI6dsAcJ8/sddefault.jpg",
+          "available": true
+        },
+        "maxresdefault": {
+          "url": "https://i.ytimg.com/vi/ujJI6dsAcJ8/maxresdefault.jpg",
+          "available": true
+        }
+      },
+      "published_at": "2021-03-05T08:05:13+00:00",
+      "description": "Anagha Clinic is a famous beauty clinic in Nagpur.  In addition, Hair transplant and Beauty Remedies and treatments are done here.  Dr. Rita Devhare  (cosmetologist) and  Dr.Sachin Devhare is the owner of Anagha Clinic. The latest clinic is at Dev Nagar in the Wardha Road area of ​​Nagpur.\n..\nVideo by-  WOMENS TV Channel, Omkar Nagar, Nagpur.\nConcept- Sandeep Kamble \nVJ Pratiksha \nDirector- Abhinav Revatkar (Shivshakti Aryavrut)\n..\nfollow up on \nFacebook- women's tv channel\nInstagram-  channel womenstv\n\nplease like our video, subscribe to the channels & share",
+      "view_count_snapshot": 530,
+      "metadata_source": "youtube_channel_rss",
+      "duration_seconds": null,
+      "duration_note": "Not available without YouTube Data API v3 (videos.list contentDetails).",
+      "website_category": null,
+      "website_category_note": "Website assigns categories only via homepage row titles (see website_placements).",
+      "website_placements": [
+        {
+          "page": "https://womenstvchannel.com/all-video/",
+          "section": "All Video grid",
+          "position": 31
+        }
+      ]
+    },
+    {
+      "youtube_id": "WpZ1UwZf6s4",
+      "watch_url": "https://www.youtube.com/watch?v=WpZ1UwZf6s4",
+      "embed_url": "https://www.youtube.com/embed/WpZ1UwZf6s4",
+      "title": "घर घर में है कुछ खास | VJ Ketaki Mumbai | Women’s TV Channel",
+      "title_source": "youtube_oembed",
+      "oembed_status": 200,
+      "embeddable_per_oembed": true,
+      "channel": {
+        "name": "Womens Tv channel",
+        "url": "https://www.youtube.com/@WomensTvchannel-n1z",
+        "channel_id": "UCLn0CjE28xvfpy_w0KCbLPQ"
+      },
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/WpZ1UwZf6s4/default.jpg",
+          "available": true
+        },
+        "mqdefault": {
+          "url": "https://i.ytimg.com/vi/WpZ1UwZf6s4/mqdefault.jpg",
+          "available": true
+        },
+        "hqdefault": {
+          "url": "https://i.ytimg.com/vi/WpZ1UwZf6s4/hqdefault.jpg",
+          "available": true
+        },
+        "sddefault": {
+          "url": "https://i.ytimg.com/vi/WpZ1UwZf6s4/sddefault.jpg",
+          "available": true
+        },
+        "maxresdefault": {
+          "url": "https://i.ytimg.com/vi/WpZ1UwZf6s4/maxresdefault.jpg",
+          "available": true
+        }
+      },
+      "published_at": "2026-05-10T04:42:00+00:00",
+      "description": "घर घर में है कुछ खास | VJ Ketaki | Women’s TV Channel\nWelcome to Women’s TV Channel, where every home has a story, every woman has a voice, and every talent deserves a platform.\nIn this episode of “घर घर में है कुछ खास”, we bring you VJ Ketaki from Mumbai, sharing her energy, presence, and talent with our audience.\nStay connected with Women’s TV Channel for inspiring stories, entertainment, lifestyle, talent showcases, and special features from women across India.\nDownload the Women’s TV Channel App from the Google Play Store and watch more such amazing content.\n\nFeaturing: VJ Ketaki\nLocation: Mumbai\nShow: घर घर में है कुछ खास\nChannel: Women’s TV Channel\n\nFor more updates, subscribe to our YouTube channel and press the bell icon.\n\n#Podcast #PodcastIndia #IndianPodcast #HindiPodcast #PodcastShow #PodcastEpisode #TalkShow #WomenPodcast #WomenStories #WomenEmpowerment #InspiringWomen #RealStories #Storytelling #InterviewSeries #MotivationalPodcast #LifestylePodcast #EntertainmentPodcast #DigitalCreator #ContentCreator #MumbaiCreator #FemaleCreator #VoiceOfWomen #WomenInMedia #YouTubePodcast #viralpodcast #WomensTVChannel #GharGharMeinHaiKuchKhaas #VJKetaki #Mumbai #WomenTalent #IndianWomen #Entertainment #Lifestyle #WomenEmpowerment #Podcast #PodcastIndia #HindiPodcast #PodcastShow #TalkShow #WomenPodcast #InspiringWomen #RealStories #InterviewSeries #YouTubePodcast #viralpodcast",
+      "view_count_snapshot": 156,
+      "metadata_source": "youtube_channel_rss",
+      "duration_seconds": null,
+      "duration_note": "Not available without YouTube Data API v3 (videos.list contentDetails).",
+      "website_category": null,
+      "website_category_note": "Website assigns categories only via homepage row titles (see website_placements).",
+      "website_placements": [
+        {
+          "page": "https://womenstvchannel.com/",
+          "section": "Homepage row: Ghar Ghar Mein Hai Kuch Khaas",
+          "position": 1,
+          "badge": "NEW"
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "unique_videos_on_website": 32,
+    "all_video_page_entries": 31,
+    "homepage_row_entries": 7,
+    "videos_with_publish_date": 16,
+    "videos_embeddable_per_oembed": 32,
+    "playlists_used_by_website": 0,
+    "live_streams_on_website": 0,
+    "shorts_on_website": 0
+  }
+}

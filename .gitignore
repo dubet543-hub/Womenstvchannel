@@ -1,0 +1,36 @@
+# macOS
+.DS_Store
+
+# Xcode / SwiftPM
+DerivedData/
+build/
+.build/
+.swiftpm/
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Secrets & signing (never commit)
+GoogleService-Info.plist
+*.xcconfig.local
+.env
+.env.*
+*.p12
+*.cer
+*.mobileprovision
+*.provisionprofile
+AuthKey_*.p8
+
+# Python
+__pycache__/
+*.pyc
+
+# Editors
+.vscode/*
+!.vscode/extensions.json
+.idea/
